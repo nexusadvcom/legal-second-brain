@@ -1,0 +1,24 @@
+{
+ "items": [
+  {
+   "type": "file",
+   "path": "Home.md"
+  },
+  {
+   "type": "file",
+   "path": "01 Daily/2026-12-07.md"
+  },
+  {
+   "type": "file",
+   "path": "07 Firm/Registers/Key Dates Register.md"
+  },
+  {
+   "type": "file",
+   "path": "08 Views/Approvals.base"
+  },
+  {
+   "type": "file",
+   "path": "08 Views/Matters.base"
+  }
+ ]
+}

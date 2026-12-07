@@ -1,0 +1,14 @@
+filters:
+  and:
+    - file.hasTag("document")
+views:
+  - type: table
+    name: Latest documents
+    sort:
+      - property: received
+        direction: DESC
+    order:
+      - file.name
+      - kind
+      - received
+      - matter

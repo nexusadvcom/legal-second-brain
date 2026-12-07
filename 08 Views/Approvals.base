@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.hasTag("draft")
+views:
+  - type: table
+    name: Waiting for approval
+    filters:
+      and:
+        - 'status == "awaiting approval"'
+    order:
+      - file.name
+      - matter
+      - approver
+  - type: kanban
+    name: Drafts board
+    groupBy:
+      property: note.status
+      direction: ASC
+    groupOrder:
+      - in progress
+      - awaiting approval
+      - sent
+    order:
+      - file.name
+      - approver

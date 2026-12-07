@@ -1,0 +1,54 @@
+filters:
+  and:
+    - file.hasTag("matter")
+    - '!file.inFolder("06 Templates")'
+formulas:
+  days_left: '(date(next_deadline) - today()).days'
+properties:
+  note.next_deadline:
+    displayName: Next key date
+  formula.days_left:
+    displayName: Days left
+  note.wip_gbp:
+    displayName: WIP (GBP)
+  note.fee_earner:
+    displayName: Fee earner
+views:
+  - type: table
+    name: By next key date
+    sort:
+      - property: next_deadline
+        direction: ASC
+    order:
+      - file.name
+      - priority
+      - status
+      - next_deadline
+      - formula.days_left
+      - fee_earner
+      - wip_gbp
+    summaries:
+      wip_gbp: Sum
+  - type: kanban
+    name: Board
+    groupBy:
+      property: note.priority
+      direction: ASC
+    groupOrder:
+      - Red
+      - Amber
+      - Green
+    order:
+      - file.name
+      - next_deadline
+      - fee_earner
+  - type: table
+    name: By fee earner
+    groupBy:
+      property: fee_earner
+      direction: ASC
+    order:
+      - file.name
+      - priority
+      - next_deadline
+      - wip_gbp

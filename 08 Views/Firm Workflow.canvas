@@ -1,0 +1,145 @@
+{
+ "nodes": [
+  {
+   "id": "a",
+   "type": "text",
+   "text": "## 00 Inbox\nEmail, scan, call note",
+   "x": 0,
+   "y": 0,
+   "width": 250,
+   "height": 100,
+   "color": "#00ADD8"
+  },
+  {
+   "id": "c",
+   "type": "text",
+   "text": "## Claude Code\n[[Document Ingestion]]",
+   "x": 330,
+   "y": 0,
+   "width": 250,
+   "height": 100,
+   "color": "#010046"
+  },
+  {
+   "id": "d",
+   "type": "text",
+   "text": "## Matter folder\nDocuments, chronology, tasks",
+   "x": 660,
+   "y": -230,
+   "width": 250,
+   "height": 100
+  },
+  {
+   "id": "e",
+   "type": "text",
+   "text": "## Registers\n[[Key Dates Register]]\n[[Conflict Register]]",
+   "x": 660,
+   "y": 0,
+   "width": 250,
+   "height": 120
+  },
+  {
+   "id": "f",
+   "type": "text",
+   "text": "## Drafts\n[[Drafting Correspondence]]",
+   "x": 660,
+   "y": 230,
+   "width": 250,
+   "height": 100
+  },
+  {
+   "id": "g",
+   "type": "text",
+   "text": "## Fee earner approves\n[[AI Use Policy]]",
+   "x": 990,
+   "y": 0,
+   "width": 250,
+   "height": 100,
+   "color": "4"
+  },
+  {
+   "id": "h",
+   "type": "text",
+   "text": "## Sent by a person\nClient, court, other side",
+   "x": 1320,
+   "y": 0,
+   "width": 250,
+   "height": 100,
+   "color": "#00ADD8"
+  },
+  {
+   "id": "i",
+   "type": "text",
+   "text": "## Every morning\n[[Morning Brief]]",
+   "x": 330,
+   "y": -230,
+   "width": 250,
+   "height": 100
+  }
+ ],
+ "edges": [
+  {
+   "id": "eac",
+   "fromNode": "a",
+   "fromSide": "right",
+   "toNode": "c",
+   "toSide": "left"
+  },
+  {
+   "id": "ecd",
+   "fromNode": "c",
+   "fromSide": "right",
+   "toNode": "d",
+   "toSide": "left"
+  },
+  {
+   "id": "ece",
+   "fromNode": "c",
+   "fromSide": "right",
+   "toNode": "e",
+   "toSide": "left"
+  },
+  {
+   "id": "ecf",
+   "fromNode": "c",
+   "fromSide": "right",
+   "toNode": "f",
+   "toSide": "left"
+  },
+  {
+   "id": "edg",
+   "fromNode": "d",
+   "fromSide": "right",
+   "toNode": "g",
+   "toSide": "left"
+  },
+  {
+   "id": "eeg",
+   "fromNode": "e",
+   "fromSide": "right",
+   "toNode": "g",
+   "toSide": "left"
+  },
+  {
+   "id": "efg",
+   "fromNode": "f",
+   "fromSide": "right",
+   "toNode": "g",
+   "toSide": "left"
+  },
+  {
+   "id": "egh",
+   "fromNode": "g",
+   "fromSide": "right",
+   "toNode": "h",
+   "toSide": "left"
+  },
+  {
+   "id": "eid",
+   "fromNode": "i",
+   "fromSide": "right",
+   "toNode": "d",
+   "toSide": "left"
+  }
+ ]
+}

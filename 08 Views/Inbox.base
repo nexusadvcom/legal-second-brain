@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.inFolder("00 Inbox")
+views:
+  - type: table
+    name: Unprocessed
+    sort:
+      - property: arrived
+        direction: DESC
+    order:
+      - file.name
+      - arrived

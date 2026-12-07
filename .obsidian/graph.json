@@ -1,0 +1,121 @@
+{
+  "collapse-filter": false,
+  "search": "-file:Home -file:index -file:log -file:CLAUDE -path:\"06 Templates\" -path:\"08 Views\" -path:\"07 Firm/Registers\" -file:README",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#matter",
+      "color": {
+        "a": 1,
+        "rgb": 65606
+      }
+    },
+    {
+      "query": "path:\"Attendance notes\"",
+      "color": {
+        "a": 1,
+        "rgb": 6737640
+      }
+    },
+    {
+      "query": "path:Drafts",
+      "color": {
+        "a": 1,
+        "rgb": 8081353
+      }
+    },
+    {
+      "query": "path:Documents",
+      "color": {
+        "a": 1,
+        "rgb": 11908533
+      }
+    },
+    {
+      "query": "path:\"03 Clients\"",
+      "color": {
+        "a": 1,
+        "rgb": 44504
+      }
+    },
+    {
+      "query": "path:\"04 Contacts\"",
+      "color": {
+        "a": 1,
+        "rgb": 9071931
+      }
+    },
+    {
+      "query": "path:\"05 Know-how\"",
+      "color": {
+        "a": 1,
+        "rgb": 760405
+      }
+    },
+    {
+      "query": "path:\"07 Firm/People\"",
+      "color": {
+        "a": 1,
+        "rgb": 13898001
+      }
+    },
+    {
+      "query": "path:\"07 Firm/Processes\"",
+      "color": {
+        "a": 1,
+        "rgb": 14714368
+      }
+    },
+    {
+      "query": "path:\"07 Firm/Registers\"",
+      "color": {
+        "a": 1,
+        "rgb": 14037868
+      }
+    },
+    {
+      "query": "path:\"07 Firm\"",
+      "color": {
+        "a": 1,
+        "rgb": 12092939
+      }
+    },
+    {
+      "query": "path:\"01 Daily\"",
+      "color": {
+        "a": 1,
+        "rgb": 1221530
+      }
+    },
+    {
+      "query": "path:\"06 Templates\"",
+      "color": {
+        "a": 1,
+        "rgb": 12895428
+      }
+    },
+    {
+      "query": "path:\"00 Inbox\"",
+      "color": {
+        "a": 1,
+        "rgb": 16735370
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -1,
+  "nodeSizeMultiplier": 1.3,
+  "lineSizeMultiplier": 0.6,
+  "collapse-forces": true,
+  "centerStrength": 0.35,
+  "repelStrength": 16,
+  "linkStrength": 1,
+  "linkDistance": 120,
+  "scale": 0.2456401350767361,
+  "close": false
+}

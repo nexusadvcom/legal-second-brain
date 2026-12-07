@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.hasTag("client")
+views:
+  - type: table
+    name: Clients
+    order:
+      - file.name
+      - client_kind
+      - id_status
+      - risk
+      - email
