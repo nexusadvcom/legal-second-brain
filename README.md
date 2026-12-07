@@ -150,6 +150,10 @@ Nexus Adv sets up second brains and AI-assisted admin for service firms.
 - Web: [nexusadv.com](https://nexusadv.com)
 - Email: [info@nexusadv.com](mailto:info@nexusadv.com)
 
+## Licence
+
+MIT. See [LICENSE](LICENSE). You may use, change and share this vault, as long as you keep the copyright notice.
+
 ---
 
 Nexus Adv Ltd, 71-75 Shelton Street, Covent Garden, London WC2H 9JQ, United Kingdom.
